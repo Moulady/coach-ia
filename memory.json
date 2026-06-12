@@ -1,0 +1,27 @@
+{
+  "user_profile": {
+    "name": "Utilisateur",
+    "age": 23,
+    "weight": 80,
+    "height": 175,
+    "goal": "weight_loss",
+    "level": "beginner"
+  },
+  "history": [
+    {
+      "date": "2026-06-12T09:54:23.504144",
+      "type": "workout",
+      "content": "Workout plan (4 days/week): 3x cardio 30min + 2x full body (squats, push-ups, lunges)"
+    },
+    {
+      "date": "2026-06-12T09:54:23.504973",
+      "type": "meal",
+      "content": "Meal plan (default - weight_loss): Breakfast: oats + fruits | Lunch: chicken + veggies + quinoa | Dinner: salmon + salad"
+    }
+  ],
+  "preferences": {
+    "diet": "",
+    "injuries": [],
+    "available_days": []
+  }
+}
